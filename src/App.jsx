@@ -26,6 +26,7 @@ const App = () => {
   )
 }
 
+
 export default App
 
 // shadow-[0_2px_6px_-1px_rgba(0,0,0,0.1),0_2px_4px_-1px_rgba(0,0,0,0.06)] pb-0.5
