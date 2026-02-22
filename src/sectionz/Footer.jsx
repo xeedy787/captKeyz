@@ -16,7 +16,7 @@ const Footer = () => {
 
 
    return (
-    <section className='min-h-screen w-full bg-[url("/src/assets/images/footer.jpg")] relative bg-cover bg-center bg-no-repeat h-screen pl-12 pt-16  border w-full mt-14 rounded-[2rem] flex  '>
+    <section className='min-h-screen w-full bg-[url("/src/assets/images/footer.jpg")] relative bg-cover bg-center bg-no-repeat h-screen pl-12 pt-16  border mt-14 rounded-[2rem] flex  '>
         <div className='absolute inset-0 bg-black/30 rounded-[2rem] '></div>
         
         <h2 className='text-4xl text-white font-unbounded font-bold w-[50rem] mr-auto z-10'>Stay in the Know With Our exclusive updates and offers.</h2>

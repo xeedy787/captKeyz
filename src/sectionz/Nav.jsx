@@ -4,7 +4,7 @@ const Nav = () => {
   return (
     <section className='   min-h-[35rem] rounded-t-[2rem] bg-gray-100 '>
         <div className='flex justify-between  p-5  '>
-            <h3 className='text-2xl font-bold font-serif'>Se<span className='text-red-600 font-mono'>re</span>Na</h3>
+            <h3 className='text-2xl font-bold font-'>Se<span className='text-red-600 font-mono'>re</span>Na</h3>
 
             <ul className="flex gap-16 font-serif mt-1 text-[13px] text-slate-gray ">
                <li className="hover:text-red-300"><a href="#">HOME</a></li>

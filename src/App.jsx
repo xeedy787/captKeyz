@@ -20,6 +20,7 @@ const App = () => {
     <Couple />
     <Product />
     <Footer />
+    <Framer />
     
     
   </div>
